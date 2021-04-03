@@ -1,6 +1,6 @@
 [AutoDock Vina](http://vina.scripps.edu) takes `.pdbqt` files and can be downloaded for [all platforms](http://vina.scripps.edu/download.html). [GPU-accelerated versions](https://github.com/ccsb-scripps/AutoDock-GPU) of AutoDock Vina exist for Linux/iOS. It ignores glycosidic torsions. If you don't care about carbohydrate torsions, I would suggest using ADV - if you do care about them, the rest of this text summarizes the complexities surrounding VinaCarb.
 
-## Running VinaCarb on Linux: Least time input / Least convenient (for Windows user)
+# Running VinaCarb on Linux: Least time input / Least convenient (for Windows user)
 [VinaCarb](http://glycam.org/docs/othertoolsservice/download-docs/publication-materials/vina-carb/) takes into account some glycosidic torsions through its [GlyLib](http://glycam.org/docs/othertoolsservice/software/computing-libraries/glylib/). If you want to run this on Linux, it works fine:
 
 1. Download VinaCarb ([vina-carb_1.0.tgz](http://glycam.org/docs/othertoolsservice/downloads/downloads-software/)).
