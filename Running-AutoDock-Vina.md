@@ -1,13 +1,13 @@
 [AutoDock Vina](http://vina.scripps.edu) takes `.pdbqt` files and can be downloaded for [all platforms](http://vina.scripps.edu/download.html). [GPU-accelerated versions](https://github.com/ccsb-scripps/AutoDock-GPU) of AutoDock Vina exist for Linux/iOS. It ignores glycosidic torsions. If you don't care about carbohydrate torsions, I would suggest using ADV - if you do care about them, the rest of this text summarizes the complexities surrounding VinaCarb.
 
-# Running VinaCarb on Linux: Least time input / Least convenient (for Windows user)
+### Running VinaCarb on Linux: Least time input / Least convenient (for Windows user)
 [VinaCarb](http://glycam.org/docs/othertoolsservice/download-docs/publication-materials/vina-carb/) takes into account some glycosidic torsions through its [GlyLib](http://glycam.org/docs/othertoolsservice/software/computing-libraries/glylib/). If you want to run this on Linux, it works fine:
 
 1. Download VinaCarb ([vina-carb_1.0.tgz](http://glycam.org/docs/othertoolsservice/downloads/downloads-software/)).
 2. Copy `VinaCarb\build\linux\release\vina-carb` (the authors have left a compiled Linux application here).
 3. Run it on Linux as you would run AutoDock Vina.
 
-## Running VinaCarb on Windows through WSL: More time input / More convenient
+### Running VinaCarb on Windows through WSL: More time input / More convenient
 If you want to run it on Windows, I highly recommend the following. Although there are many steps, I can virtually guarantee it works:
 
 1. Follow all steps to install [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL and WSL2 both work, it doesn't matter much which you choose, although WSL is apparently faster for native Linux applications.
@@ -18,7 +18,7 @@ If you want to run it on Windows, I highly recommend the following. Although the
     - The location of `vina-carb` relative to `~` and the location of the `.bat` file need to both be specified. For my computer, these values are set to: `/mnt/e/Users/`[user]`/Desktop/Docking; ../Docking/vina-carb`. Depending on your setup, this will greatly differ.
     - The further parameters vary greatly depending on your preferences. In an integrated `.bat` I call as: `--ligand "%~n2/%~n3.pdbqt" !npar! --out !nw!.pdbqt --log !nw!.log --num_modes 120 --exhaustiveness 20 --energy_range 10`. Here `!npar!` puts further contents of `*.enzyme`.
 
-## Recompiling VinaCarb: Most time input / Least convenient
+### Recompiling VinaCarb: Most time input / Least convenient
 This consists of several parts, namely compiling of Boost, AutoDock Vina and GlyLib.
 
 AutoDock Vina allows both [Windows and Linux compilation](http://vina.scripps.edu/manual.html#build), originally using [Boost](https://sourceforge.net/projects/boost/files/boost-binaries/) libraries [1.41.0](https://sourceforge.net/projects/boost/files/boost-binaries/1.41.0/). This approach has multiple hurdles:
