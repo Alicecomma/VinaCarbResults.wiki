@@ -1,4 +1,4 @@
 Welcome to the VinaCarbResults wiki!
 
-* Workflow
+* [As part of workflow](https://github.com/Alicecomma/VinaCarbResults/wiki/As-part-of-workflow)
 * Running AutoDock Vina
